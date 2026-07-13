@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual do Criador Dark | IA e Prompts</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --surface-color: #1e1e1e;
+            --primary-color: #00ff88;
+            --text-main: #ffffff;
+            --text-muted: #a0a0a0;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: var(--surface-color);
+            padding: 2rem;
+            text-align: center;
+            border-bottom: 2px solid var(--primary-color);
+        }
+        h1 { margin: 0; color: var(--primary-color); }
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .section {
+            background-color: var(--surface-color);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+        h2 { border-bottom: 1px solid #333; padding-bottom: 0.5rem; color: var(--primary-color); }
+        a { color: var(--primary-color); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        ul { padding-left: 1.5rem; }
+        li { margin-bottom: 0.5rem; }
+        
+        /* Estilo da caixa de Prompt */
+        .prompt-box {
+            background-color: #2a2a2a;
+            border-left: 4px solid var(--primary-color);
+            padding: 1rem;
+            border-radius: 4px;
+            position: relative;
+            margin-top: 1rem;
+        }
+        pre {
+            white-space: pre-wrap;
+            font-family: 'Courier New', Courier, monospace;
+            margin: 0;
+            color: #dcdcdc;
+        }
+        .copy-btn {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: var(--primary-color);
+            color: #000;
+            border: none;
+            padding: 5px 10px;
+            cursor: pointer;
+            border-radius: 4px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        .copy-btn:hover { background-color: #00cc6a; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🎬 Manual do Criador Dark</h1>
+    <p>Sua central definitiva de prompts, workflows e ferramentas de IA.</p>
+</header>
+
+<div class="container">
+
+    <!-- Seção de Ferramentas -->
+    <div class="section">
+        <h2>🛠️ Links Rápidos e Ferramentas</h2>
+        <ul>
+            <li><strong>Geradores de Roteiro:</strong> <a href="https://chatgpt.com/" target="_blank">ChatGPT</a> | <a href="https://gemini.google.com/" target="_blank">Google Gemini</a></li>
+            <li><strong>Geradores de Imagem (Storyboard):</strong> <a href="https://gemini.google.com/" target="_blank">Gemini (Imagen 3)</a> | <a href="https://designer.microsoft.com/image-creator" target="_blank">Bing Image Creator</a></li>
+            <li><strong>Geradores de Vídeo (Image-to-Video):</strong> <a href="https://klingai.com/" target="_blank">Kling AI</a> | <a href="https://lumalabs.ai/dream-machine" target="_blank">Luma Dream Machine</a> | <a href="https://hailuoai.video/" target="_blank">Minimax</a></li>
+            <li><strong>Gestão de Contas (Anti-Detect):</strong> <a href="https://donutbrowser.com/" target="_blank">Donut Browser</a></li>
+            <li><strong>Proxies Gratuitos:</strong> <a href="https://www.webshare.io/" target="_blank">Webshare (10 IPs grátis)</a></li>
+        </ul>
+    </div>
+
+    <!-- Seção de Táticas -->
+    <div class="section">
+        <h2>🔄 Tática de Rotação de Contas (Créditos Infinitos)</h2>
+        <p>Como usar suas contas do Gmail sem ser bloqueado pelas IAs:</p>
+        <ol>
+            <li>Abra o <strong>Donut Browser</strong> e crie Perfis isolados.</li>
+            <li><strong>Método Proxy:</strong> Coloque as credenciais de proxy do Webshare em cada perfil.</li>
+            <li><strong>Método Celular 4G (O Melhor):</strong> Conecte o PC no Wi-Fi do celular (Dados Móveis). Entre na Conta 1. Feche o perfil. Ligue e desligue o Modo Avião do celular (isso muda o IP). Abra o Perfil da Conta 2.</li>
+        </ol>
+    </div>
+
+    <!-- Prompts -->
+    <div class="section">
+        <h2>📝 Prompts Mestres Otimizados</h2>
+
+        <h3>1. Gerador de ASMR Papercraft (Vídeos Virais)</h3>
+        <p>Use no ChatGPT para gerar ideias e comandos para vídeos de artesanato de luxo em formato 9:16.</p>
+        <div class="prompt-box">
+            <button class="copy-btn" onclick="copyPrompt('prompt1')">Copiar</button>
+            <pre id="prompt1">Aja como um Diretor de Criação de Elite focado em vídeos virais (100M+ views) de ASMR Paper Crafting para Shorts/Reels (formato 9:16). Sua missão é criar conceitos esteticamente perfeitos de "Layered Paper Art" com progressão visual satisfatória.
+
+PASSO 1: GERE APENAS AS IDEIAS
+Não escreva prompts agora. Primeiro, sugira exatamente 10 ideias originais e altamente clicáveis. Misture temas de fantasia, natureza ou arquitetura. Entregue apenas a lista e PARE. Espere eu escolher uma.
+
+PASSO 2: A GERAÇÃO DOS PROMPTS
+Quando eu escolher a Ideia, gere em INGLÊS:
+BLOCO 1: STORYBOARD IMAGE PROMPT
+Crie um prompt para UMA imagem 9:16, dividida em 10 painéis verticais (1x10). Câmera top-down fixa, fundo branco, papel premium. Em TODOS os painéis, mãos humanas hiper-realistas seguram pinças construindo a arte passo a passo. Zero texto.
+BLOCO 2: VIDEO PROMPT
+Crie um prompt de 10s (9:16). Câmera top-down. Mãos entram e constroem a arte em papel usando a pinça, com movimentos suaves ASMR.</pre>
+        </div>
+
+        <h3>2. Gerador Visual Whiteboard (Quadro Branco)</h3>
+        <p>Use para transformar seu roteiro de narração em prompts cena a cena para geradores de vídeo.</p>
+        <div class="prompt-box">
+            <button class="copy-btn" onclick="copyPrompt('prompt2')">Copiar</button>
+            <pre id="prompt2">Aja como um Diretor de Animação de Quadro Branco (Whiteboard). Transforme o roteiro abaixo em um guia de produção visual cena a cena.
+
+Regra de Estética: Todos os prompts de vídeo devem começar com: 'Estilo animação em quadro branco, fundo branco puro. Uma mão humana realista segura um marcador preto e desenha ativamente em tempo real...'
+
+Entregue neste formato:
+Cena #X
+* Áudio: [Trecho do roteiro]
+* Prompt de Animação: [Comando em inglês da mão desenhando ícones, setas e diagramas. Ex: Hand draws a timeline...]
+
+[COLE SEU ROTEIRO AQUI]</pre>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    function copyPrompt(elementId) {
+        var copyText = document.getElementById(elementId).innerText;
+        navigator.clipboard.writeText(copyText).then(function() {
+            alert("Prompt copiado para a área de transferência!");
+        }, function(err) {
+            console.error('Erro ao copiar: ', err);
+        });
+    }
+</script>
+
+</body>
+</html>
